@@ -2,7 +2,7 @@
 
 This document extracts comprehensive component behavior requirements from unit tests, Storybook stories, and TypeScript interfaces, providing detailed specifications for component implementation, validation, and integration patterns.
 
-*Last updated: 2026-11-29T09:49:11.516Z*
+*Last updated: 2026-12-06T09:49:49.167Z*
 *Generated automatically from source code analysis*
 
 ## 1. LocaleSwitcher Component Requirements
