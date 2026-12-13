@@ -4,7 +4,7 @@
 
 This document provides a comprehensive catalog of all React components in the Next.js health management application. The components are classified by type, functionality, and usage patterns to help developers understand the architecture and reusability patterns.
 
-*Last updated: 2026-12-06T09:49:49.162Z*
+*Last updated: 2026-12-13T15:26:04.281Z*
 *Generated automatically from source code analysis*
 
 ## Component Classification
